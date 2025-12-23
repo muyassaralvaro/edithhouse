@@ -1,0 +1,372 @@
+ERROR - 2025-07-07 00:17:35 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'db_edithhouse' in C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_edithhouse', 3306, '', 0)
+#1 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 C:\laragon\www\webedithhouse\app\Controllers\Home.php(238): CodeIgniter\BaseModel->first()
+#7 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\Home->flogin()
+#8 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webedithhouse\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'db_edithhouse' in C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#5 C:\laragon\www\webedithhouse\app\Controllers\Home.php(238): CodeIgniter\BaseModel->first()
+#6 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\Home->flogin()
+#7 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\laragon\www\webedithhouse\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-07-07 00:17:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'db_edithhouse'
+[Method: POST, Route: flogin]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `table_pegawai`
+WHERE `username` = :username:
+OR `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Home.php(238): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->flogin()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-07-07 00:19:15 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'db_edithhouse' in C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_edithhouse', 3306, '', 0)
+#1 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 C:\laragon\www\webedithhouse\app\Controllers\Home.php(238): CodeIgniter\BaseModel->first()
+#7 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\Home->flogin()
+#8 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webedithhouse\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'db_edithhouse' in C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#5 C:\laragon\www\webedithhouse\app\Controllers\Home.php(238): CodeIgniter\BaseModel->first()
+#6 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\Home->flogin()
+#7 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\laragon\www\webedithhouse\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-07-07 00:19:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'db_edithhouse'
+[Method: POST, Route: flogin]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `table_pegawai`
+WHERE `username` = :username:
+OR `email` = :email:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Controllers\Home.php(238): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->flogin()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-07-07 00:31:31 --> mysqli_sql_exception: Table 'db_edithhouse.table_pasok' doesn't exist in C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `table_p...', 0)
+#1 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_p...')
+#2 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_p...')
+#3 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_p...', Array, false)
+#4 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+#6 C:\laragon\www\webedithhouse\app\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+#7 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+#8 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webedithhouse\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-07-07 00:31:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_edithhouse.table_pasok' doesn't exist
+[Method: GET, Route: dashboard/pasok]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 4 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-07 00:31:31 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_edithhouse.table_pasok' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 6 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-07 00:31:31 --> [Caused by] mysqli_sql_exception: Table 'db_edithhouse.table_pasok' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 7 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-07-07 00:32:02 --> mysqli_sql_exception: Table 'db_edithhouse.table_pasok' doesn't exist in C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `table_p...', 0)
+#1 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_p...')
+#2 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_p...')
+#3 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_p...', Array, false)
+#4 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+#6 C:\laragon\www\webedithhouse\app\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+#7 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+#8 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webedithhouse\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-07-07 00:32:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_edithhouse.table_pasok' doesn't exist
+[Method: GET, Route: dashboard/pasok]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 4 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-07 00:32:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_edithhouse.table_pasok' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 6 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-07 00:32:02 --> [Caused by] mysqli_sql_exception: Table 'db_edithhouse.table_pasok' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 7 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-07-07 00:32:47 --> mysqli_sql_exception: Table 'db_edithhouse.table_pasok' doesn't exist in C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `table_p...', 0)
+#1 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_p...')
+#2 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_p...')
+#3 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_p...', Array, false)
+#4 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+#6 C:\laragon\www\webedithhouse\app\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+#7 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+#8 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webedithhouse\vendor\codeigniter4\framework\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webedithhouse\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-07-07 00:32:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_edithhouse.table_pasok' doesn't exist
+[Method: GET, Route: dashboard/pasok]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 4 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-07 00:32:47 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'db_edithhouse.table_pasok' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 6 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-07 00:32:47 --> [Caused by] mysqli_sql_exception: Table 'db_edithhouse.table_pasok' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `table_pasok`.*, `table_pemasok`.`nama_pemasok`, `table_pegawai`.`nama_pegawai`
+FROM `table_pasok`
+LEFT JOIN `table_pemasok` ON `table_pasok`.`id_pemasok` = `table_pemasok`.`id_pemasok`
+LEFT JOIN `table_pegawai` ON `table_pasok`.`id_pegawai` = `table_pegawai`.`id_pegawai`
+ LIMIT 10', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(10, 0)
+ 7 APPPATH\Controllers\Home.php(138): CodeIgniter\BaseModel->findAll(10, 0)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->dashboard('pasok')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
